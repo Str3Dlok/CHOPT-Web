@@ -47,3 +47,5 @@ No se publica (carpeta con guion bajo). Antes de citar en una entrada nueva, com
 | Vázquez-Durán, J. A., & Gil-Docampo, M. | 2026 | https://doi.org/10.4995/var.2024.25621 | 2026-10-22-optimizacion-para-videojuegos |
 | Kerbl, B., Kopanas, G., Leimkühler, T., & Drettakis, G. | 2023 | https://doi.org/10.1145/3592433 | 2026-11-01-gaussian-splatting-concepto |
 | Li, X., Martino, A., Chiabrando, F., & Li, X. | 2026 | https://doi.org/10.5194/isprs-archives-XLIX-B2-2026-451-2026 | 2026-11-01-gaussian-splatting-concepto |
+| Fadilah, W. A., Murtiyoso, A., Landes, T., & Grussenmeyer, P. | 2026 | https://doi.org/10.5194/isprs-archives-XLVIII-2-W12-2026-143-2026 | 2026-11-15-gaussian-splatting-resultados |
+| Huang, B., Yu, Z., Chen, A., Geiger, A., & Gao, S. | 2024 | https://doi.org/10.1145/3641519.3657428 | 2026-11-15-gaussian-splatting-resultados |
