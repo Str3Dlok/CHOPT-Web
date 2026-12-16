@@ -43,3 +43,5 @@ No se publica (carpeta con guion bajo). Antes de citar en una entrada nueva, com
 | Cui, H., & Wu, J. | 2025 | https://doi.org/10.3390/app152212287 | 2026-09-23-egipto-turismo-y-tecnologia |
 | Champion, E., & Rahaman, H. | 2020 | https://doi.org/10.4995/var.2020.13226 | 2026-10-07-repositorios-de-patrimonio |
 | Gaspari, F., Ioli, F., Barbieri, F., Rivieri, C., Dondi, M., & Pinto, L. | 2023 | https://doi.org/10.5194/isprs-archives-XLVIII-M-2-2023-661-2023 | 2026-10-07-repositorios-de-patrimonio |
+| Díaz Alemán, M. D. | 2023 | https://doi.org/10.37558/gec.v24i1.1147 | 2026-10-22-optimizacion-para-videojuegos |
+| Vázquez-Durán, J. A., & Gil-Docampo, M. | 2026 | https://doi.org/10.4995/var.2024.25621 | 2026-10-22-optimizacion-para-videojuegos |
