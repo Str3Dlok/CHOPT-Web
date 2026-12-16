@@ -49,3 +49,5 @@ No se publica (carpeta con guion bajo). Antes de citar en una entrada nueva, com
 | Li, X., Martino, A., Chiabrando, F., & Li, X. | 2026 | https://doi.org/10.5194/isprs-archives-XLIX-B2-2026-451-2026 | 2026-11-01-gaussian-splatting-concepto |
 | Fadilah, W. A., Murtiyoso, A., Landes, T., & Grussenmeyer, P. | 2026 | https://doi.org/10.5194/isprs-archives-XLVIII-2-W12-2026-143-2026 | 2026-11-15-gaussian-splatting-resultados |
 | Huang, B., Yu, Z., Chen, A., Geiger, A., & Gao, S. | 2024 | https://doi.org/10.1145/3641519.3657428 | 2026-11-15-gaussian-splatting-resultados |
+| Fiz, I., Martín, P. M., Hofman, V. Y., Puente, G., Moruno, C., & Mallafrè, C. | 2026 | https://doi.org/10.4995/var.2026.25581 | 2026-12-14-unreal-5-9-ia-en-el-motor |
+| Epic Games (fuente oficial, no científica) | 2026 | https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available | 2026-12-14-unreal-5-9-ia-en-el-motor |
