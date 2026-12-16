@@ -63,6 +63,6 @@ Un software potente no arregla una mala captura. La fotogrametría se gana delan
 
 ## Bibliografía principal
 
-Billi, D., Caroti, G., & Piemonte, A. (2025). Metric error assessment regarding geometric 3D reconstruction of transparent surfaces via SfM enhanced by 2D and 3D Gaussian splatting. *Sensors, 25*(14), Artículo 4410. https://doi.org/10.3390/s25144410
+Billi, D., Caroti, G., & Piemonte, A. (2025). Metric error assessment regarding geometric 3D reconstruction of transparent surfaces via SfM enhanced by 2D and 3D Gaussian splatting. *Sensors, 25*(14), Artículo 4410. <https://doi.org/10.3390/s25144410>
 
-Farella, E. M., Morelli, L., Rigon, S., Grilli, E., & Remondino, F. (2022). Analysing key steps of the photogrammetric pipeline for museum artefacts 3D digitisation. *Sustainability, 14*(9), Artículo 5740. https://doi.org/10.3390/su14095740
+Farella, E. M., Morelli, L., Rigon, S., Grilli, E., & Remondino, F. (2022). Analysing key steps of the photogrammetric pipeline for museum artefacts 3D digitisation. *Sustainability, 14*(9), Artículo 5740. <https://doi.org/10.3390/su14095740>

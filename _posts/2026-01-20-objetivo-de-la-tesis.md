@@ -31,6 +31,6 @@ Ese es el horizonte: aprender de lo que tenemos y de lo que perdimos, hacer un p
 
 ## Bibliografía principal
 
-Comisión Europea, Dirección General de Redes de Comunicación, Contenido y Tecnología. (2022). *Study on quality in 3D digitisation of tangible cultural heritage: Mapping parameters, formats, standards, benchmarks, methodologies and guidelines*. Oficina de Publicaciones de la Unión Europea. https://doi.org/10.2759/471776
+Comisión Europea, Dirección General de Redes de Comunicación, Contenido y Tecnología. (2022). *Study on quality in 3D digitisation of tangible cultural heritage: Mapping parameters, formats, standards, benchmarks, methodologies and guidelines*. Oficina de Publicaciones de la Unión Europea. <https://doi.org/10.2759/471776>
 
-Denard, H. (Ed.). (2009). *The London Charter for the computer-based visualisation of cultural heritage* (Versión 2.1). https://londoncharter.org/
+Denard, H. (Ed.). (2009). *The London Charter for the computer-based visualisation of cultural heritage* (Versión 2.1). <https://londoncharter.org/>

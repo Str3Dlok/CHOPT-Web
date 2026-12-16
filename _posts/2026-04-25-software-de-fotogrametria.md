@@ -53,6 +53,6 @@ Gracias a esta comparación se ve con más claridad cuál es el flujo de trabajo
 
 ## Bibliografía principal
 
-Páez-Cuervo, A., Gonzales-Hernández, J. D., & Upegui, E. (2020). Fotogrametría SfM como herramienta para la preservación del patrimonio cultural de Bogotá (Colombia): caso de estudio La Rebeca. *UD y la Geomática*, (15), 40–49. https://revistas.udistrital.edu.co/index.php/UDGeo/article/view/15252
+Páez-Cuervo, A., Gonzales-Hernández, J. D., & Upegui, E. (2020). Fotogrametría SfM como herramienta para la preservación del patrimonio cultural de Bogotá (Colombia): caso de estudio La Rebeca. *UD y la Geomática*, (15), 40–49. <https://revistas.udistrital.edu.co/index.php/UDGeo/article/view/15252>
 
-Xing, Y., Yang, S., Fahy, C., Harwood, T., & Shell, J. (2025). Capturing the past, shaping the future: A scoping review of photogrammetry in cultural building heritage. *Electronics, 14*(18), Artículo 3666. https://doi.org/10.3390/electronics14183666
+Xing, Y., Yang, S., Fahy, C., Harwood, T., & Shell, J. (2025). Capturing the past, shaping the future: A scoping review of photogrammetry in cultural building heritage. *Electronics, 14*(18), Artículo 3666. <https://doi.org/10.3390/electronics14183666>

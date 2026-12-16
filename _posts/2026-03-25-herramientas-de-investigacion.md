@@ -68,4 +68,4 @@ Ninguna herramienta investiga por ti. Lo que hacen es quitarte el caos de encima
 
 ## Bibliografía principal
 
-Rethlefsen, M. L., Kirtley, S., Waffenschmidt, S., Ayala, A. P., Moher, D., Page, M. J., Koffel, J. B., & PRISMA-S Group. (2021). PRISMA-S: An extension to the PRISMA Statement for reporting literature searches in systematic reviews. *Systematic Reviews, 10*, Artículo 39. https://doi.org/10.1186/s13643-020-01542-z
+Rethlefsen, M. L., Kirtley, S., Waffenschmidt, S., Ayala, A. P., Moher, D., Page, M. J., Koffel, J. B., & PRISMA-S Group. (2021). PRISMA-S: An extension to the PRISMA Statement for reporting literature searches in systematic reviews. *Systematic Reviews, 10*, Artículo 39. <https://doi.org/10.1186/s13643-020-01542-z>

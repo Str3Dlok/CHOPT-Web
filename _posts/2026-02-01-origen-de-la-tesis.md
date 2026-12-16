@@ -39,6 +39,6 @@ Optimizar, al final, es eso: saber usar bien las tijeras.
 
 ## Bibliografía principal
 
-Caro, J. L., & Hansen, S. (2015). De la fotogrametría a la difusión del patrimonio arqueológico mediante game engines: Menga un caso de estudio. *Virtual Archaeology Review, 6*(12), 58. https://doi.org/10.4995/var.2015.4159
+Caro, J. L., & Hansen, S. (2015). De la fotogrametría a la difusión del patrimonio arqueológico mediante game engines: Menga un caso de estudio. *Virtual Archaeology Review, 6*(12), 58. <https://doi.org/10.4995/var.2015.4159>
 
-Chai, K., & Li, Y. (2022). Cultural heritage assets optimization workflow for interactive system development. En *2022 IEEE 46th Annual Computers, Software, and Applications Conference (COMPSAC)* (pp. 1822–1827). IEEE. https://doi.org/10.1109/COMPSAC54236.2022.00290
+Chai, K., & Li, Y. (2022). Cultural heritage assets optimization workflow for interactive system development. En *2022 IEEE 46th Annual Computers, Software, and Applications Conference (COMPSAC)* (pp. 1822–1827). IEEE. <https://doi.org/10.1109/COMPSAC54236.2022.00290>

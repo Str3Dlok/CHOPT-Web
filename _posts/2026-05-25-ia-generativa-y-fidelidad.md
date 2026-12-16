@@ -48,8 +48,8 @@ La pregunta no es si la IA generativa es buena o mala, sino **para qué y para q
 
 ## Bibliografía principal
 
-Barreau, J.-B., & Gouézin, P. (2026). From stones to screen: Open-source 3D modeling and AI video generation for reconstructing the Coëby Necropolis. *Heritage, 9*(1), Artículo 24. https://doi.org/10.3390/heritage9010024
+Barreau, J.-B., & Gouézin, P. (2026). From stones to screen: Open-source 3D modeling and AI video generation for reconstructing the Coëby Necropolis. *Heritage, 9*(1), Artículo 24. <https://doi.org/10.3390/heritage9010024>
 
-Denard, H. (Ed.). (2009). *The London Charter for the computer-based visualisation of cultural heritage* (Versión 2.1). https://londoncharter.org/
+Denard, H. (Ed.). (2009). *The London Charter for the computer-based visualisation of cultural heritage* (Versión 2.1). <https://londoncharter.org/>
 
-Frischer, B., & López-Menchero Bendicho, V. M. (2025). Project to operationalize the Seville Principles. En S. Campana, D. Ferdani, H. Graf, G. Guidi, Z. Hegarty, S. Pescarin y F. Remondino (Eds.), *Digital Heritage 2025*. The Eurographics Association. https://doi.org/10.2312/dh.20253007
+Frischer, B., & López-Menchero Bendicho, V. M. (2025). Project to operationalize the Seville Principles. En S. Campana, D. Ferdani, H. Graf, G. Guidi, Z. Hegarty, S. Pescarin y F. Remondino (Eds.), *Digital Heritage 2025*. The Eurographics Association. <https://doi.org/10.2312/dh.20253007>

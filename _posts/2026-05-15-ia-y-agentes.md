@@ -54,6 +54,6 @@ La IA no investiga por nosotros, pero bien usada nos da algo muy valioso: tiempo
 
 ## Bibliografía principal
 
-ALLEA. (2023). *The European Code of Conduct for Research Integrity – Revised edition 2023*. ALLEA. https://doi.org/10.26356/ECOC
+ALLEA. (2023). *The European Code of Conduct for Research Integrity – Revised edition 2023*. ALLEA. <https://doi.org/10.26356/ECOC>
 
-Cotella, V. A. (2023). From 3D point clouds to HBIM: Application of artificial intelligence in cultural heritage. *Automation in Construction, 152*, Artículo 104936. https://doi.org/10.1016/j.autcon.2023.104936
+Cotella, V. A. (2023). From 3D point clouds to HBIM: Application of artificial intelligence in cultural heritage. *Automation in Construction, 152*, Artículo 104936. <https://doi.org/10.1016/j.autcon.2023.104936>

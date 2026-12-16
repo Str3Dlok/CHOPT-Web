@@ -33,4 +33,4 @@ Y si quieres verme en acción, en mi [canal de YouTube](https://www.youtube.com/
 
 ## Para seguirme
 
-Baeza, A. [Str3Dlok]. (s. f.). *Alex Baeza Str3Dlok* [Canal de YouTube]. YouTube. https://www.youtube.com/@str3dlok
+Baeza, A. [Str3Dlok]. (s. f.). *Alex Baeza Str3Dlok* [Canal de YouTube]. YouTube. <https://www.youtube.com/@str3dlok>

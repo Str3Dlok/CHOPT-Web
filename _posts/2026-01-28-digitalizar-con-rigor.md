@@ -37,6 +37,6 @@ Esto es solo el principio del camino. Ahora queda recorrerlo e ir descubriendo, 
 
 ## Bibliografía principal
 
-Ferrarotti, A., Rodríguez, I., Usón, J., Baldoni, S., Gutiérrez, J., Berjón, D., Morán, F., Battisti, F., García, N., Carli, M., & Cabrera, J. (2025). Analysis of objective 3D mesh quality metrics for cultural heritage. En *2025 17th International Conference on Quality of Multimedia Experience (QoMEX)* (pp. 1–4). IEEE. https://doi.org/10.1109/QoMEX65720.2025.11219903
+Ferrarotti, A., Rodríguez, I., Usón, J., Baldoni, S., Gutiérrez, J., Berjón, D., Morán, F., Battisti, F., García, N., Carli, M., & Cabrera, J. (2025). Analysis of objective 3D mesh quality metrics for cultural heritage. En *2025 17th International Conference on Quality of Multimedia Experience (QoMEX)* (pp. 1–4). IEEE. <https://doi.org/10.1109/QoMEX65720.2025.11219903>
 
-Garstki, K. (2017). Virtual representation: The production of 3D digital artifacts. *Journal of Archaeological Method and Theory, 24*(3), 726–750. https://doi.org/10.1007/s10816-016-9285-z
+Garstki, K. (2017). Virtual representation: The production of 3D digital artifacts. *Journal of Archaeological Method and Theory, 24*(3), 726–750. <https://doi.org/10.1007/s10816-016-9285-z>

@@ -43,7 +43,7 @@ No todo es perfecto. Aunque apunté gran parte del proceso, fue realmente una **
 
 ## Bibliografía principal
 
-Donadio, E. (2018). *3D photogrammetric data modeling and optimization for multipurpose analysis and representation of cultural heritage assets* [Tesis doctoral, Politecnico di Torino]. IRIS. https://iris.polito.it/handle/11583/2712721
+Donadio, E. (2018). *3D photogrammetric data modeling and optimization for multipurpose analysis and representation of cultural heritage assets* [Tesis doctoral, Politecnico di Torino]. IRIS. <https://iris.polito.it/handle/11583/2712721>
 
-Orych, A. (2015). Review of methods for determining the spatial resolution of UAV sensors. *The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences, XL-1/W4*, 391–395. https://doi.org/10.5194/isprsarchives-XL-1-W4-391-2015
+Orych, A. (2015). Review of methods for determining the spatial resolution of UAV sensors. *The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences, XL-1/W4*, 391–395. <https://doi.org/10.5194/isprsarchives-XL-1-W4-391-2015>
 
