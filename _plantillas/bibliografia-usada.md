@@ -11,7 +11,7 @@ No se publica (carpeta con guion bajo). Antes de citar en una entrada nueva, com
 | Garstki, K. | 2017 | https://doi.org/10.1007/s10816-016-9285-z | 2026-01-28-digitalizar-con-rigor |
 | Caro, J. L., & Hansen, S. | 2015 | https://doi.org/10.4995/var.2015.4159 | 2026-02-01-origen-de-la-tesis |
 | Chai, K., & Li, Y. | 2022 | https://doi.org/10.1109/COMPSAC54236.2022.00290 | 2026-02-01-origen-de-la-tesis |
-| Real Decreto 576/2023 | 3586 | https://www.boe.es/eli/es/rd/2023/07/04/576 | 2026-02-10-camino-al-doctorado |
+| Real Decreto 576/2023 (BOE núm. 170) | 2023 | https://www.boe.es/eli/es/rd/2023/07/04/576 | 2026-02-10-camino-al-doctorado |
 | Page, M. J., McKenzie, J. E., Bossuyt, P. M., Boutron, I., Hoffmann, T. C., Mulrow, C. D., Shamseer, L., Tetzlaff, J. M., Akl, E. A., Brennan, S. E., Chou, R., Glanville, J., Grimshaw, J. M., Hróbjartsson, A., Lalu, M. M., Li, T., Loder, E. W., Mayo-Wilson, E., McDonald, S., … Moher, D. | 2021 | https://doi.org/10.1136/bmj.n71 | 2026-03-15-prisma |
 | Rethlefsen, M. L., Kirtley, S., Waffenschmidt, S., Ayala, A. P., Moher, D., Page, M. J., Koffel, J. B., & PRISMA-S Group. | 2021 | https://doi.org/10.1186/s13643-020-01542-z | 2026-03-25-herramientas-de-investigacion |
 | Billi, D., Caroti, G., & Piemonte, A. | 2025 | https://doi.org/10.3390/s25144410 | 2026-04-02-que-es-la-fotogrametria |
