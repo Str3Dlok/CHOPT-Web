@@ -13,7 +13,7 @@ tags: [objetivo, patrimonio]
 
 Las catástrofes naturales y los conflictos bélicos ponen en riesgo, cada vez con más frecuencia, piezas, edificios y espacios que forman parte de nuestra historia. Al mismo tiempo, las tecnologías actuales nos permiten documentarlos con un nivel de detalle impensable hace pocos años. Conservar en digital todo el patrimonio que se pueda ha dejado de ser una opción: es una necesidad.
 
-No es una preocupación solo mía. Un estudio encargado por la Comisión Europea (2022) revisó parámetros, formatos y estándares de calidad en la digitalización 3D del patrimonio para proponer recomendaciones hacia criterios comunes. Y ya en 2009, la Carta de Londres (Denard, 2009) pedía que cualquier visualización del patrimonio fuera transparente sobre cómo se ha obtenido.
+No es una preocupación solo mía. Un estudio encargado por la Comisión Europea (2022) revisó parámetros, formatos y estándares de calidad en la digitalización 3D del patrimonio para proponer recomendaciones hacia criterios comunes. Y un estándar común es posible: Historic England (2024) mantiene unas especificaciones técnicas para el levantamiento del patrimonio, fotogrametría incluida, que sirven de referencia para encargar y revisar estos trabajos.
 
 ## Qué propone la tesis
 
@@ -33,4 +33,4 @@ Ese es el horizonte: aprender de lo que tenemos y de lo que perdimos, hacer un p
 
 Comisión Europea, Dirección General de Redes de Comunicación, Contenido y Tecnología. (2022). *Study on quality in 3D digitisation of tangible cultural heritage: Mapping parameters, formats, standards, benchmarks, methodologies and guidelines*. Oficina de Publicaciones de la Unión Europea. <https://doi.org/10.2759/471776>
 
-Denard, H. (Ed.). (2009). *The London Charter for the computer-based visualisation of cultural heritage* (Versión 2.1). <https://londoncharter.org/>
+Historic England. (2024). *Geospatial survey specifications for cultural heritage* (HEAG317). Historic England. <https://historicengland.org.uk/images-books/publications/geospatial-survey-specifications-cultural-heritage/>
