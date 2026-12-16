@@ -23,9 +23,13 @@ Después de unas semanas probando, y apoyándome en lo que ya habían hecho otro
 
 **4. Unreal Engine: visualización en tiempo real.** Por último, el modelo optimizado entra en un entorno de Unreal Engine. Ahí creé un **prototipo de visor** en el que se pueden ver los modelos, inspeccionar su geometría, cambiar la iluminación y explorar el resultado con libertad.
 
+Optimizar modelos fotogramétricos de alta resolución con técnicas de la industria del videojuego, sin perder su valor métrico, ya lo planteaba Donadio (2018) en su tesis doctoral.
+
 ## ¿Cómo sé que está bien?
 
 Que un modelo "se vea bien" no basta. Para comprobar la calidad real usé una **carta USAF 1951**, un patrón de líneas cada vez más finas pensado para medir la resolución. Analizándola con **ImageJ** se puede ver hasta qué nivel de detalle llega la captura y, sobre todo, si ese detalle se mantiene en el modelo final.
+
+Usar cartas de resolución para medir el detalle real de un sistema de imagen es una práctica asentada; Orych (2015) revisa los métodos y cartas de prueba más habituales para determinar la resolución espacial.
 
 ## El resultado
 
@@ -36,3 +40,10 @@ Esto permitió obtener **modelos útiles para todo tipo de públicos**, expertos
 ## A tener en cuenta
 
 No todo es perfecto. Aunque apunté gran parte del proceso, fue realmente una **fase de pruebas**, así que todavía **no es un flujo completamente replicable**. Y ese es justo el reto de la tesis: convertir lo que funcionó en un proceso documentado, ordenado y repetible por cualquier persona. El primer paso ya está dado.
+
+## Bibliografía principal
+
+Donadio, E. (2018). *3D photogrammetric data modeling and optimization for multipurpose analysis and representation of cultural heritage assets* [Tesis doctoral, Politecnico di Torino]. IRIS. https://iris.polito.it/handle/11583/2712721
+
+Orych, A. (2015). Review of methods for determining the spatial resolution of UAV sensors. *The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences, XL-1/W4*, 391–395. https://doi.org/10.5194/isprsarchives-XL-1-W4-391-2015
+

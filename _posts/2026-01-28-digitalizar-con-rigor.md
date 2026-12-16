@@ -23,6 +23,8 @@ La respuesta es muy fácil: el patrimonio se deteriora y se pierde. Las catástr
 
 Además, hay personas que no pueden ir a verlo en persona y necesitan hacer una visita en remoto, algo que estas técnicas hacen posible.
 
+La literatura científica lleva tiempo avisando: un modelo 3D no es una copia neutra del objeto, sino el resultado de muchas decisiones técnicas que hay que documentar (Garstki, 2017). Y medir su calidad con métricas objetivas, no solo a ojo, es un tema que se sigue investigando en patrimonio (Ferrarotti et al., 2025).
+
 ## Qué aporta este estudio
 
 En mi caso, el trabajo se centra en lo optimizado y lo estudiado, no solo en lo visualmente atractivo. Por eso se desarrollará un flujo de trabajo que considera la **resolución**, la **geometría** y el **color** como parámetros clave para analizar los resultados.
@@ -32,3 +34,9 @@ Cuando hayamos hecho una digitalización 3D, podremos someterla a estas pruebas 
 ## Lo que viene
 
 Esto es solo el principio del camino. Ahora queda recorrerlo e ir descubriendo, en las próximas fases, desarrollos, prototipos, flujos de trabajo, pruebas y experimentos que ayuden a concretar y asegurar ese camino.
+
+## Bibliografía principal
+
+Ferrarotti, A., Rodríguez, I., Usón, J., Baldoni, S., Gutiérrez, J., Berjón, D., Morán, F., Battisti, F., García, N., Carli, M., & Cabrera, J. (2025). Analysis of objective 3D mesh quality metrics for cultural heritage. En *2025 17th International Conference on Quality of Multimedia Experience (QoMEX)* (pp. 1–4). IEEE. https://doi.org/10.1109/QoMEX65720.2025.11219903
+
+Garstki, K. (2017). Virtual representation: The production of 3D digital artifacts. *Journal of Archaeological Method and Theory, 24*(3), 726–750. https://doi.org/10.1007/s10816-016-9285-z

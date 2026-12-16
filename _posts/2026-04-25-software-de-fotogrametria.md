@@ -22,6 +22,8 @@ No todo el software es igual en cuanto a licencia. A grandes rasgos, lo he orden
 - **Gratuito con condiciones.** **RealityScan** (el antiguo **RealityCapture**, que Epic Games renombró en su versión 2.0) es gratuito para estudiantes, centros educativos y particulares o empresas por debajo de un millón de dólares de ingresos anuales. **Unreal Engine** sigue una lógica parecida.
 - **Libre y abierto.** **Meshroom** (basado en AliceVision), **COLMAP** y **OpenMVS** son de código abierto, igual que **Blender**, que ya forma parte de mi flujo para revisar y preparar los modelos.
 
+Las revisiones recientes confirman esta variedad: Xing et al. (2025) repasan cómo se está usando la fotogrametría, junto con los drones, para documentar el patrimonio construido.
+
 ## Lo que tienen en común
 
 Al comparar todos estos programas aparece algo interesante: **por dentro, el flujo es casi siempre el mismo**. Cambian los nombres de los botones, pero los pasos se repiten:
@@ -43,6 +45,14 @@ No es solo una cuestión de dinero. El código abierto me da dos cosas más:
 - **Transparencia.** Se puede saber qué hace cada paso, algo importante cuando el resultado tiene que ser válido para personas expertas.
 - **Libertad para construir encima.** Si el programa es abierto o tiene una interfaz por línea de comandos o *scripting*, puedo **programar herramientas** que automaticen la parte técnica. La idea es que el usuario final no tenga que pelearse con cientos de parámetros, que es justo donde mucha gente se pierde.
 
+Y se puede hacer con software libre: Páez-Cuervo et al. (2020) documentaron un monumento urbano mediante fotogrametría SfM trabajando con programas gratuitos como Regard3D y MeshLab.
+
 ## A tener en cuenta
 
 Gracias a esta comparación se ve con más claridad cuál es el flujo de trabajo común y dónde están las vías libres y abiertas. Con ellas se puede **automatizar la comprobación de calidad y la validación de la optimización**. No se trata de elegir un único programa "ganador", sino de entender qué piezas encajan para que el proceso sea fiable, asequible y repetible por cualquiera.
+
+## Bibliografía principal
+
+Páez-Cuervo, A., Gonzales-Hernández, J. D., & Upegui, E. (2020). Fotogrametría SfM como herramienta para la preservación del patrimonio cultural de Bogotá (Colombia): caso de estudio La Rebeca. *UD y la Geomática*, (15), 40–49. https://doi.org/10.14483/23448407.15252
+
+Xing, Y., Yang, S., Fahy, C., Harwood, T., & Shell, J. (2025). Capturing the past, shaping the future: A scoping review of photogrammetry in cultural building heritage. *Electronics, 14*(18), Artículo 3666. https://doi.org/10.3390/electronics14183666

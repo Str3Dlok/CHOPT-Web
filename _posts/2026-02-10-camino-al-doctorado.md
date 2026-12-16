@@ -59,6 +59,8 @@ Depende de la modalidad que elijas:
 - **Tiempo completo:** hasta 4 años, con posibilidad de 1 año de prórroga.
 - **Tiempo parcial:** hasta 7 años, también con 1 año de prórroga.
 
+Estos plazos no son un capricho de cada universidad: los fija la normativa estatal, el Real Decreto 99/2011, actualizado por el Real Decreto 576/2023.
+
 ## Y después… la acreditación
 
 Doctorarse no es llegar a la meta. Por encima está la acreditación, que pide publicaciones, trabajos e investigación. Muchos de esos méritos se pueden ir sumando ya durante la etapa predoctoral, así que conviene tenerla en mente desde el principio. Esto da para otra entrada entera, así que lo dejo aquí.
@@ -66,3 +68,7 @@ Doctorarse no es llegar a la meta. Por encima está la acreditación, que pide p
 ## Mi consejo
 
 Si te estás planteando este camino, ten en cuenta todo lo anterior y, sobre todo, lo básico: un grado y un máster, siempre oficiales. En internet hay muchísima información para resolver tus dudas concretas. Yo solo quería enseñar el proceso para que se vea que, aunque sea algo tedioso, con un buen plan a largo plazo y dedicación es un camino muy alcanzable.
+
+## Normativa principal
+
+Real Decreto 576/2023, de 4 de julio, por el que se modifica el Real Decreto 99/2011, de 28 de enero, por el que se regulan las enseñanzas oficiales de doctorado. *Boletín Oficial del Estado*. https://www.boe.es/eli/es/rd/2023/07/04/576

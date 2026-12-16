@@ -22,10 +22,14 @@ Dicho así parece magia, pero tiene truco: el software solo puede reconstruir lo
 - **Detalle y vuelta al general.** No hace falta que el objeto salga siempre entero. Podemos acercarnos para sacar una sección de detalle y luego alejarnos poco a poco para seguir con las fotos generales. Así el software "engancha" el detalle con el conjunto y controlamos mucho mejor la calidad de cada zona.
 - **Referencias en la escena.** Junto al objeto conviene dejar alguna marca o carta conocida. Sirve para dar **escala real** al modelo y para **comprobar la calidad** que hemos obtenido en la captura.
 
+Farella et al. (2022) analizan uno a uno los pasos clave del flujo fotogramétrico aplicado a piezas de museo, empezando por la captura.
+
 ## Luz y materiales difíciles
 
 - **Mejor luz difusa que luz directa.** La luz directa (el sol, un foco duro) genera sombras marcadas que se quedan "pintadas" en la textura y son muy difíciles de eliminar después. En exterior, los días nublados son nuestros aliados; en interior, una iluminación de estudio bien repartida.
 - **Transparentes y reflectantes.** El cristal, el metal pulido o el agua son un dolor de cabeza: lo que la cámara ve cambia según el ángulo, y el software no consigue entender su profundidad. Se pueden capturar, pero requieren técnicas específicas.
+
+Lo de las superficies transparentes está bien documentado: Billi et al. (2025) midieron el error que comete la fotogrametría al reconstruir objetos de vidrio y probaron técnicas para mejorar el resultado.
 
 ## Configuración de cámara
 
@@ -56,3 +60,9 @@ A partir de ahí se ajusta según el escenario, la luz y el objeto. No hay una r
 ## A tener en cuenta
 
 Un software potente no arregla una mala captura. La fotogrametría se gana delante del objeto: con orden, paciencia y unas condiciones lo más controladas posible. Todo lo que hagamos bien en ese momento nos lo ahorramos después en el ordenador.
+
+## Bibliografía principal
+
+Billi, D., Caroti, G., & Piemonte, A. (2025). Metric error assessment regarding geometric 3D reconstruction of transparent surfaces via SfM enhanced by 2D and 3D Gaussian splatting. *Sensors, 25*(14), Artículo 4410. https://doi.org/10.3390/s25144410
+
+Farella, E. M., Morelli, L., Rigon, S., Grilli, E., & Remondino, F. (2022). Analysing key steps of the photogrammetric pipeline for museum artefacts 3D digitisation. *Sustainability, 14*(9), Artículo 5740. https://doi.org/10.3390/su14095740

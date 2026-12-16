@@ -19,6 +19,8 @@ No es una frase cualquiera. Se construye juntando los conceptos principales con 
 
 Esa misma frase se adapta y se lanza en cada buscador, y se apunta siempre con su fecha y el número de resultados. Si la frase está mal pensada, todo lo que venga después cojea.
 
+Documentar así las búsquedas no es manía mía: existe una extensión de PRISMA, PRISMA-S (Rethlefsen et al., 2021), dedicada precisamente a explicar cómo informar de las bases de datos, las cadenas y las fechas para que la búsqueda se pueda reproducir.
+
 ## Dónde buscar
 
 No todos los buscadores son iguales. Cada uno cubre una parte distinta de la literatura, así que lo normal es usar varios:
@@ -63,3 +65,7 @@ Eso sí, con dos cuidados:
 ## A tener en cuenta
 
 Ninguna herramienta investiga por ti. Lo que hacen es quitarte el caos de encima: dónde estaba aquel artículo, de dónde salía esa cita, qué tenía que ver esto con aquello. El orden es: una buena frase de búsqueda, varios buscadores, un único sitio donde guardar y un espacio donde conectar ideas. Con eso, todo lo que vas descubriendo deja de ser una pila de PDFs y se convierte en conocimiento que puedes usar.
+
+## Bibliografía principal
+
+Rethlefsen, M. L., Kirtley, S., Waffenschmidt, S., Ayala, A. P., Moher, D., Page, M. J., Koffel, J. B., & PRISMA-S Group. (2021). PRISMA-S: An extension to the PRISMA Statement for reporting literature searches in systematic reviews. *Systematic Reviews, 10*, Artículo 39. https://doi.org/10.1186/s13643-020-01542-z

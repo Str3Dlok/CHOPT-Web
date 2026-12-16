@@ -29,8 +29,16 @@ Con la IA esto se ha vuelto más evidente. Hay una analogía que me gusta mucho:
 
 Con todo esto en la cabeza surgió la oportunidad de colaborar con un museo. La propuesta fue sencilla: tenían una pieza digitalizada por fotogrametría y querían que todo ese material fuese útil y estuviese optimizado. Era exactamente el problema que llevaba años resolviendo, pero en un campo donde importa todavía más, porque hablamos de patrimonio cultural.
 
+Este cruce entre videojuegos y patrimonio no es nuevo. Hace ya una década, Caro y Hansen (2015) llevaron un modelo fotogramétrico a un motor de videojuegos para difundir un yacimiento arqueológico. Y estudios más recientes, como el de Chai y Li (2022), insisten en que sin un flujo de optimización claro esos modelos no llegan a usarse en sistemas interactivos.
+
 ## La idea
 
 De ahí nace esta tesis: un flujo de trabajo para digitalizar patrimonio que sea optimizado, validable y replicable, incluso por personas no expertas, y que aun así sea útil para especialistas y restauradores. No se trata de que la tecnología lo haga todo sola. Se trata de que quien la usa entienda lo que está haciendo.
 
 Optimizar, al final, es eso: saber usar bien las tijeras.
+
+## Bibliografía principal
+
+Caro, J. L., & Hansen, S. (2015). De la fotogrametría a la difusión del patrimonio arqueológico mediante game engines: Menga un caso de estudio. *Virtual Archaeology Review, 6*(12), 58. https://doi.org/10.4995/var.2015.4159
+
+Chai, K., & Li, Y. (2022). Cultural heritage assets optimization workflow for interactive system development. En *2022 IEEE 46th Annual Computers, Software, and Applications Conference (COMPSAC)* (pp. 1822–1827). IEEE. https://doi.org/10.1109/COMPSAC54236.2022.00290

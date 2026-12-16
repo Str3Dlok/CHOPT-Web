@@ -13,6 +13,8 @@ tags: [objetivo, patrimonio]
 
 Las catástrofes naturales y los conflictos bélicos ponen en riesgo, cada vez con más frecuencia, piezas, edificios y espacios que forman parte de nuestra historia. Al mismo tiempo, las tecnologías actuales nos permiten documentarlos con un nivel de detalle impensable hace pocos años. Conservar en digital todo el patrimonio que se pueda ha dejado de ser una opción: es una necesidad.
 
+No es una preocupación solo mía. Un estudio encargado por la Comisión Europea (2022) revisó parámetros, formatos y estándares de calidad en la digitalización 3D del patrimonio para proponer recomendaciones hacia criterios comunes. Y ya en 2009, la Carta de Londres (Denard, 2009) pedía que cualquier visualización del patrimonio fuera transparente sobre cómo se ha obtenido.
+
 ## Qué propone la tesis
 
 El problema no es solo tecnológico. Hoy cada equipo digitaliza a su manera, con criterios distintos y resultados difíciles de comparar. Es como si cada uno cocinara la misma receta con ingredientes y medidas diferentes: a veces sale bien, a veces no, y nadie sabe muy bien por qué.
@@ -26,3 +28,9 @@ Si ese procedimiento se convierte en un estándar a nivel europeo, cualquier per
 > Construir un mundo donde los gemelos digitales puedan hablarnos de nuestro patrimonio actual y de nuestro patrimonio pasado.
 
 Ese es el horizonte: aprender de lo que tenemos y de lo que perdimos, hacer un patrimonio mejor, tener una cultura más unificada y conseguir que la historia de la humanidad no se pierda. Y si alguien piensa que es demasiado ambicioso, le recuerdo que empecé entre caballos y he acabado aquí.
+
+## Bibliografía principal
+
+Comisión Europea, Dirección General de Redes de Comunicación, Contenido y Tecnología. (2022). *Study on quality in 3D digitisation of tangible cultural heritage: Mapping parameters, formats, standards, benchmarks, methodologies and guidelines*. Oficina de Publicaciones de la Unión Europea. https://doi.org/10.2759/471776
+
+Denard, H. (Ed.). (2009). *The London Charter for the computer-based visualisation of cultural heritage* (Versión 2.1). https://londoncharter.org/

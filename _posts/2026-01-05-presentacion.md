@@ -28,3 +28,9 @@ Buena pregunta. Voy a hacer una tesis doctoral, sí, pero sigo siendo un chaval 
 Parte del trabajo está sujeto a acuerdos de confidencialidad, así que aquí encontrarás el proceso y las ideas, no los resultados completos; esos llegarán cuando se puedan publicar.
 
 Proyectos como este me mantienen vivo y activo de cara al futuro. Y como no podía ser de otra forma: **¡que viva Blender y que viva el open source!**
+
+Y si quieres verme en acción, en mi [canal de YouTube](https://www.youtube.com/@str3dlok) llevo años enseñando Blender; con el tiempo también irá apareciendo parte de este doctorado.
+
+## Para seguirme
+
+Baeza, A. [Str3Dlok]. (s. f.). *Alex Baeza Str3Dlok* [Canal de YouTube]. YouTube. https://www.youtube.com/@str3dlok
