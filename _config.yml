@@ -1,7 +1,7 @@
 # Configuración del sitio · Str3Dlok / Tesis
 title: "Str3Dlok"
-tagline: "Tesis doctoral sobre gemelos digitales de patrimonio cultural"
-description: "Bitácora de la tesis doctoral de Alejandro Baeza (Str3Dlok) sobre digitalización 3D de patrimonio cultural y gemelos digitales."
+tagline: "Tesis doctoral sobre experiencias virtuales de patrimonio cultural"
+description: "Bitácora de la tesis doctoral de Alejandro Baeza (Str3Dlok) sobre digitalización 3D de patrimonio cultural con técnicas de videojuegos y experiencias virtuales."
 author:
   name: "Alejandro Baeza"
   twitter: str3dlok
@@ -18,7 +18,7 @@ image:
   path: /assets/img/og-image.png
   width: 1200
   height: 630
-  alt: "Gemelos digitales de patrimonio cultural · Str3Dlok"
+  alt: "Experiencias virtuales de patrimonio cultural · Str3Dlok"
 twitter:
   username: str3dlok
   card: summary_large_image

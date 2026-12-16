@@ -27,6 +27,27 @@
     [desde, hasta].forEach(function (s) { var o = document.createElement('option'); o.value = m; o.textContent = etiqueta; s.appendChild(o); });
   });
 
+  // Hashtags: los más usados primero y plegados en una sola línea; el botón "…" (último) despliega el resto.
+  var filtros = document.getElementById('filters'), mas = document.getElementById('mas'), expandido = false;
+  function num(c) { var n = c.querySelector('.n'); return n ? +n.textContent : 0; }
+  chips.sort(function (a, b) { return num(b) - num(a) || a.dataset.f.localeCompare(b.dataset.f); })
+    .forEach(function (c) { filtros.insertBefore(c, mas); });
+  function plegar() {
+    chips.forEach(function (c) { c.classList.remove('oculto'); });
+    if (!chips.length) return;
+    var top = chips[0].offsetTop;
+    if (expandido) { mas.hidden = false; mas.textContent = 'menos'; mas.setAttribute('aria-expanded', 'true'); mas.setAttribute('aria-label', 'Mostrar menos hashtags'); return; }
+    mas.textContent = '…'; mas.setAttribute('aria-expanded', 'false'); mas.setAttribute('aria-label', 'Ver todos los hashtags');
+    mas.hidden = true;
+    if (chips[chips.length - 1].offsetTop === top) return;   // caben todos en una línea
+    mas.hidden = false;
+    for (var i = chips.length - 1; i > 0 && mas.offsetTop !== top; i--) chips[i].classList.add('oculto');
+    // Si hay un hashtag elegido que ha quedado oculto, se muestra la lista completa
+    if (chips.some(function (c) { return c.classList.contains('oculto') && elegidos.indexOf(c.dataset.f) > -1; })) { expandido = true; plegar(); }
+  }
+  mas.addEventListener('click', function () { expandido = !expandido; plegar(); });
+  var tRes; window.addEventListener('resize', function () { clearTimeout(tRes); tRes = setTimeout(plegar, 150); });
+
   var elegidos = [];
   function aplicar(guardar) {
     var texto = norm(q.value.trim());
@@ -81,6 +102,9 @@
     elegidos = (u.get('tag') || '').split(',').filter(function (t) { return chips.some(function (c) { return c.dataset.f === t; }); });
     desde.value = u.get('desde') || ''; hasta.value = u.get('hasta') || ''; orden.value = u.get('orden') === 'asc' ? 'asc' : 'desc';
     aplicar(false);
+    if (typeof plegar === 'function' && mas) plegar();
   };
   window.filtrarBitacora();
+  plegar();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(plegar);
 })();

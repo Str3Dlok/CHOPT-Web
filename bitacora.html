@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Bitácora de investigación"
-description: "Diario de avances de la tesis doctoral de Alejandro Baeza sobre digitalización 3D y gemelos digitales de patrimonio cultural."
+description: "Diario de avances de la tesis doctoral de Alejandro Baeza sobre digitalización 3D y experiencias virtuales de patrimonio cultural."
 nav: bitacora
 permalink: /bitacora/
 script: /assets/js/bitacora.js
@@ -26,7 +26,7 @@ script: /assets/js/bitacora.js
         <label class="field cut"><select id="orden" aria-label="Orden"><option value="desc">Recientes</option><option value="asc">Antiguas</option></select></label>
       </div>
       <div class="filters" id="filters" aria-label="Hashtags (puedes elegir varios)">
-        {% assign etiquetas = site.tags | sort %}{% for t in etiquetas %}<button class="cut" type="button" data-f="{{ t[0] }}" aria-pressed="false">#{{ t[0] }}<span class="n">{{ t[1].size }}</span></button>{% endfor %}
+        {% assign etiquetas = site.tags | sort %}{% for t in etiquetas %}<button class="cut" type="button" data-f="{{ t[0] }}" aria-pressed="false">#{{ t[0] }}<span class="n">{{ t[1].size }}</span></button>{% endfor %}<button class="cut mas" type="button" id="mas" aria-expanded="false" aria-label="Ver todos los hashtags" hidden>…</button>
       </div>
       <div class="finder-status">
         <span class="mono" id="cuenta" aria-live="polite"></span>

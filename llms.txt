@@ -13,8 +13,8 @@ Definir un flujo de trabajo validable y replicable para digitalizar patrimonio c
 
 ## Líneas de investigación
 - Digitalización 3D con técnicas de videojuegos y alta tecnología: escaneado, procesado y visualización final.
-- Gemelos digitales de patrimonio existente y perdido.
 - Universalización de procesos de digitalización a nivel técnico.
+- Experiencias digitales y virtuales (tiempo real, web, VR/AR) de patrimonio existente y perdido.
 
 ## Páginas
 - [Inicio]({{ '/' | absolute_url }}): objetivo, líneas de investigación y flujo de trabajo.

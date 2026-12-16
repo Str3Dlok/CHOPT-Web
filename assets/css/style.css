@@ -169,6 +169,9 @@ a.tag:hover,.tag.a{color:var(--gold);border-color:color-mix(in srgb,var(--gold) 
 .filters .n{margin-left:6px;font-size:.6rem;opacity:.55}
 .finder .filters{justify-content:flex-start;gap:6px}
 .finder .filters button{padding:5px 10px;font-size:.66rem}
+.finder .filters button.oculto{display:none}
+.finder .filters button.mas{color:var(--gold);letter-spacing:.12em}
+.finder .filters button.mas:hover{border-color:var(--gold)}
 .finder-status{display:flex;justify-content:space-between;align-items:center;min-height:20px}
 .finder-status .mono{font-size:.64rem}
 .clear{background:none;border:0;color:var(--gold);cursor:pointer;font-size:.64rem}
