@@ -71,4 +71,4 @@ Si te estás planteando este camino, ten en cuenta todo lo anterior y, sobre tod
 
 ## Normativa principal
 
-Real Decreto 576/2023, de 4 de julio, por el que se modifica el Real Decreto 99/2011, de 28 de enero, por el que se regulan las enseñanzas oficiales de doctorado. *Boletín Oficial del Estado*. https://www.boe.es/eli/es/rd/2023/07/04/576
+Real Decreto 576/2023, de 4 de julio, por el que se modifican el Real Decreto 99/2011, de 28 de enero, por el que se regulan las enseñanzas oficiales de doctorado; el Real Decreto 1002/2010, de 5 de agosto, sobre expedición de títulos universitarios oficiales; y el Real Decreto 641/2021, de 27 de julio. *Boletín Oficial del Estado*, 170, de 18 de julio de 2023, 103571–103586. https://www.boe.es/eli/es/rd/2023/07/04/576

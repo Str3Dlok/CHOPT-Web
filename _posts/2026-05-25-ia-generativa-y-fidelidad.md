@@ -30,7 +30,7 @@ A nivel experto la cosa cambia por completo. Lo que hace la IA generativa es **m
 - **Aparecen elementos que nadie ha pedido.** La IA puede añadir detalles basándose en sus referencias y bases de datos, sin ningún criterio sobre esa pieza concreta.
 - **Se pierde la autoría y la validación del dato.** Si no se puede separar lo capturado de lo inventado, una restauración basada en ese modelo puede convertirse en un dato inválido simplemente por haber usado IA generativa.
 
-Esto conecta con principios que ya existían antes de la IA. La Carta de Londres (Denard, 2009) pide transparencia intelectual: dejar claro qué parte de una visualización se basa en evidencias y cuál es hipótesis. Y los Principios de Sevilla (2011) insisten en la autenticidad y en no presentar como real lo que es reconstrucción. Una IA generativa que mezcla ambas cosas sin dejar rastro choca de frente con los dos.
+Esto conecta con principios que ya existían antes de la IA. La Carta de Londres (Denard, 2009) pide transparencia intelectual: dejar claro qué parte de una visualización se basa en evidencias y cuál es hipótesis. Y los Principios de Sevilla, ratificados por ICOMOS en 2017, insisten en la autenticidad: hay que poder distinguir lo real de lo reconstruido (Frischer y López-Menchero Bendicho, 2025). Una IA generativa que mezcla ambas cosas sin dejar rastro choca de frente con los dos.
 
 ## Mi conclusión para esta tesis
 
@@ -52,4 +52,4 @@ Barreau, J.-B., & Gouézin, P. (2026). From stones to screen: Open-source 3D mod
 
 Denard, H. (Ed.). (2009). *The London Charter for the computer-based visualisation of cultural heritage* (Versión 2.1). https://londoncharter.org/
 
-International Forum of Virtual Archaeology. (2011). *Principles of Seville: International principles of virtual archaeology*. https://vwhl.luddy.indiana.edu/sevillePrinciples/index.html
+Frischer, B., & López-Menchero Bendicho, V. M. (2025). Project to operationalize the Seville Principles. En S. Campana, D. Ferdani, H. Graf, G. Guidi, Z. Hegarty, S. Pescarin y F. Remondino (Eds.), *Digital Heritage 2025*. The Eurographics Association. https://doi.org/10.2312/dh.20253007
