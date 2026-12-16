@@ -1,6 +1,6 @@
 ---
 title: "El camino al doctorado: requisitos, papeles, costes y plazos"
-date: 2026-12-09 12:00:00 +0100
+date: 2026-02-10 12:00:00 +0100
 author: "Alejandro Baeza"
 image: /assets/img/posts/2026-12-09-camino-doctorado.webp
 image_alt: "Escalera dorada de cuatro peldaños: grado, máster, doctorado y acreditación"

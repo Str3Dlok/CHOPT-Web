@@ -1,6 +1,6 @@
 ---
 title: "Por qué optimizar: el origen de esta tesis"
-date: 2026-12-06 12:00:00 +0100
+date: 2026-02-01 12:00:00 +0100
 author: "Alejandro Baeza"
 image: /assets/img/posts/2026-12-06-origen-tesis.webp
 image_alt: "Esfera de malla muy densa a la izquierda, unas tijeras doradas en el centro y la misma esfera optimizada con pocos polígonos a la derecha"

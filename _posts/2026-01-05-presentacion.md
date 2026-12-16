@@ -1,6 +1,6 @@
 ---
 title: "Hola, soy Alejandro Baeza (Str3Dlok)"
-date: 2026-11-21 10:00:00 +0100
+date: 2026-01-05 10:00:00 +0100
 author: "Alejandro Baeza"
 image: /assets/img/posts/2026-11-21-presentacion.webp
 image_alt: "Logo de Str3Dlok sobre una rejilla técnica"

@@ -1,6 +1,6 @@
 ---
 title: "El objetivo: un estándar para conservar el patrimonio en digital"
-date: 2026-11-21 12:00:00 +0100
+date: 2026-01-20 12:00:00 +0100
 author: "Alejandro Baeza"
 image: /assets/img/posts/2026-11-21-objetivo.webp
 image_alt: "Arco clásico dibujado en malla que se transforma en nube de puntos"

@@ -1,6 +1,6 @@
 ---
 title: "Digitalizar patrimonio con rigor: que no solo se vea bien, que sirva"
-date: 2026-12-02 12:00:00 +0100
+date: 2026-01-28 12:00:00 +0100
 author: "Alejandro Baeza"
 image: /assets/img/posts/2026-12-02-objetivo-estudio.webp
 image_alt: "Jarrón dibujado mitad en malla y mitad en nube de puntos, rodeado de cámaras que lo fotografían"
