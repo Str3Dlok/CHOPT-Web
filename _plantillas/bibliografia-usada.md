@@ -27,3 +27,5 @@ No se publica (carpeta con guion bajo). Antes de citar en una entrada nueva, com
 | Frischer, B., & López-Menchero Bendicho, V. M. | 2025 | https://doi.org/10.2312/dh.20253007 | 2026-05-25-ia-generativa-y-fidelidad |
 | Guillem, A., Abergel, V., Roussel, R., Comte, F., Pamart, A., & De Luca, L. | 2025 | https://doi.org/10.3390/heritage8110476 | 2026-06-20-gemelo-digital |
 | Parrinello, S., & Picchio, F. | 2023 | https://doi.org/10.3390/drones7090576 | 2026-06-20-gemelo-digital |
+| Melendreras Ruiz, R., Marín Torres, M. T., & Sánchez Allegue, P. | 2022 | https://doi.org/10.1145/3469126 | 2026-07-04-escaneres-3d |
+| Teppati Losè, L., Spreafico, A., Chiabrando, F., & Giulio Tonolo, F. | 2022 | https://doi.org/10.3390/rs14174157 | 2026-07-04-escaneres-3d |
