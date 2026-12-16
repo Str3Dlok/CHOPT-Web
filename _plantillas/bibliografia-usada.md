@@ -35,3 +35,5 @@ No se publica (carpeta con guion bajo). Antes de citar en una entrada nueva, com
 | Orzechowski, M., Opioła, Ł., Lamata Martínez, I., Ioannides, M., Panayiotou, P. N., Dutka, Ł., Słota, R. G., & Kitowski, J. | 2026 | https://doi.org/10.1016/j.future.2025.107964 | 2026-08-05-ia-primera-fase |
 | Liu, J., Azhar, S., Willkens, D., & Li, B. | 2023 | https://doi.org/10.3390/virtualworlds2020006 | 2026-08-18-hbim |
 | Martínez-Carricondo, P., Carvajal-Ramírez, F., Yero-Paneque, L., & Agüera-Vega, F. | 2021 | https://doi.org/10.1186/s40494-021-00571-8 | 2026-08-18-hbim |
+| Hess, M., & Robson, S. | 2012 | https://doi.org/10.5194/isprsarchives-XXXIX-B5-103-2012 | 2026-08-28-calidad-de-imagen |
+| International Organization for Standardization (ISO 19264-1:2021) | 2021 | https://committee.iso.org/standard/79172.html | 2026-08-28-calidad-de-imagen |
