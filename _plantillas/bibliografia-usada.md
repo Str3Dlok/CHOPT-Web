@@ -39,3 +39,5 @@ No se publica (carpeta con guion bajo). Antes de citar en una entrada nueva, com
 | International Organization for Standardization (ISO 19264-1:2021) | 2021 | https://committee.iso.org/standard/79172.html | 2026-08-28-calidad-de-imagen |
 | Savini, F., Cordisco, A., Fabbrocino, G., Giallonardo, M., Trizio, I., & Marra, A. | 2025 | https://doi.org/10.3390/drones9110775 | 2026-09-12-realidad-virtual-aumentada-mixta |
 | Stylianidis, E., Evangelidis, K., Vital, R., Dafiotis, P., & Sylaiou, S. | 2022 | https://doi.org/10.3390/heritage5040146 | 2026-09-12-realidad-virtual-aumentada-mixta |
+| Anastasovitis, E., Georgiou, G., Matinopoulou, E., Nikolopoulos, S., Kompatsiaris, I., & Roumeliotis, M. | 2024 | https://doi.org/10.3390/electronics13071396 | 2026-09-23-egipto-turismo-y-tecnologia |
+| Cui, H., & Wu, J. | 2025 | https://doi.org/10.3390/app152212287 | 2026-09-23-egipto-turismo-y-tecnologia |
