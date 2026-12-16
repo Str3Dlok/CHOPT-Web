@@ -29,3 +29,5 @@ No se publica (carpeta con guion bajo). Antes de citar en una entrada nueva, com
 | Parrinello, S., & Picchio, F. | 2023 | https://doi.org/10.3390/drones7090576 | 2026-06-20-gemelo-digital |
 | Melendreras Ruiz, R., Marín Torres, M. T., & Sánchez Allegue, P. | 2022 | https://doi.org/10.1145/3469126 | 2026-07-04-escaneres-3d |
 | Teppati Losè, L., Spreafico, A., Chiabrando, F., & Giulio Tonolo, F. | 2022 | https://doi.org/10.3390/rs14174157 | 2026-07-04-escaneres-3d |
+| Ferdani, D., Ronchi, D., Fanini, B., Manganelli Del Fà, R., d'Annibale, E., Bordignon, A., & Pescarin, S. | 2023 | https://doi.org/10.5194/isprs-archives-XLVIII-M-2-2023-535-2023 | 2026-07-15-tres-pilares |
+| Neamțu, C., Comes, R., Popovici, D.-M., Băutu, E., Mateescu-Suciu, L., Syrotnik, A., & Popovici, M.-I. | 2024 | https://doi.org/10.1145/3639933 | 2026-07-15-tres-pilares |
