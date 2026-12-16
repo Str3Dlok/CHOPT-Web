@@ -6,7 +6,7 @@
   var posts = [].slice.call(list.querySelectorAll('.post'));
   var q = document.getElementById('q'), desde = document.getElementById('desde'),
       hasta = document.getElementById('hasta'), orden = document.getElementById('orden'),
-      chips = [].slice.call(document.querySelectorAll('#filters button')),
+      chips = [].slice.call(document.querySelectorAll('#filters button[data-f]')),
       cuenta = document.getElementById('cuenta'), limpiar = document.getElementById('limpiar'),
       empty = document.getElementById('empty');
 
