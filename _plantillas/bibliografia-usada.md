@@ -41,3 +41,5 @@ No se publica (carpeta con guion bajo). Antes de citar en una entrada nueva, com
 | Stylianidis, E., Evangelidis, K., Vital, R., Dafiotis, P., & Sylaiou, S. | 2022 | https://doi.org/10.3390/heritage5040146 | 2026-09-12-realidad-virtual-aumentada-mixta |
 | Anastasovitis, E., Georgiou, G., Matinopoulou, E., Nikolopoulos, S., Kompatsiaris, I., & Roumeliotis, M. | 2024 | https://doi.org/10.3390/electronics13071396 | 2026-09-23-egipto-turismo-y-tecnologia |
 | Cui, H., & Wu, J. | 2025 | https://doi.org/10.3390/app152212287 | 2026-09-23-egipto-turismo-y-tecnologia |
+| Champion, E., & Rahaman, H. | 2020 | https://doi.org/10.4995/var.2020.13226 | 2026-10-07-repositorios-de-patrimonio |
+| Gaspari, F., Ioli, F., Barbieri, F., Rivieri, C., Dondi, M., & Pinto, L. | 2023 | https://doi.org/10.5194/isprs-archives-XLVIII-M-2-2023-661-2023 | 2026-10-07-repositorios-de-patrimonio |
