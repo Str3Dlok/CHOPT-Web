@@ -45,3 +45,5 @@ No se publica (carpeta con guion bajo). Antes de citar en una entrada nueva, com
 | Gaspari, F., Ioli, F., Barbieri, F., Rivieri, C., Dondi, M., & Pinto, L. | 2023 | https://doi.org/10.5194/isprs-archives-XLVIII-M-2-2023-661-2023 | 2026-10-07-repositorios-de-patrimonio |
 | Díaz Alemán, M. D. | 2023 | https://doi.org/10.37558/gec.v24i1.1147 | 2026-10-22-optimizacion-para-videojuegos |
 | Vázquez-Durán, J. A., & Gil-Docampo, M. | 2026 | https://doi.org/10.4995/var.2024.25621 | 2026-10-22-optimizacion-para-videojuegos |
+| Kerbl, B., Kopanas, G., Leimkühler, T., & Drettakis, G. | 2023 | https://doi.org/10.1145/3592433 | 2026-11-01-gaussian-splatting-concepto |
+| Li, X., Martino, A., Chiabrando, F., & Li, X. | 2026 | https://doi.org/10.5194/isprs-archives-XLIX-B2-2026-451-2026 | 2026-11-01-gaussian-splatting-concepto |
