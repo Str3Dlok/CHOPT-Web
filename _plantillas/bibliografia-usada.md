@@ -33,3 +33,5 @@ No se publica (carpeta con guion bajo). Antes de citar en una entrada nueva, com
 | Neamțu, C., Comes, R., Popovici, D.-M., Băutu, E., Mateescu-Suciu, L., Syrotnik, A., & Popovici, M.-I. | 2024 | https://doi.org/10.1145/3639933 | 2026-07-15-tres-pilares |
 | Manfredi, V., Bolognesi, C. M., & Fai, S. | 2025 | https://doi.org/10.5194/isprs-archives-XLVIII-M-9-2025-973-2025 | 2026-08-05-ia-primera-fase |
 | Orzechowski, M., Opioła, Ł., Lamata Martínez, I., Ioannides, M., Panayiotou, P. N., Dutka, Ł., Słota, R. G., & Kitowski, J. | 2026 | https://doi.org/10.1016/j.future.2025.107964 | 2026-08-05-ia-primera-fase |
+| Liu, J., Azhar, S., Willkens, D., & Li, B. | 2023 | https://doi.org/10.3390/virtualworlds2020006 | 2026-08-18-hbim |
+| Martínez-Carricondo, P., Carvajal-Ramírez, F., Yero-Paneque, L., & Agüera-Vega, F. | 2021 | https://doi.org/10.1186/s40494-021-00571-8 | 2026-08-18-hbim |
