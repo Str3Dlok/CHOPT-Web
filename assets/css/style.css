@@ -1,4 +1,4 @@
-/* ===== Str3Dlok · Tesis — hoja de estilos única ===== */
+/* ===== CHOPT · Tesis — hoja de estilos única ===== */
 
 /* --- Temas --- */
 :root,[data-theme="oscuro"]{
@@ -60,6 +60,7 @@ body{background:var(--bg);color:var(--text);font:16px/1.65 var(--sans);transitio
 @keyframes glitch{0%{text-shadow:2px 0 var(--gold),-2px 0 color-mix(in srgb,var(--text) 50%,transparent)}25%{transform:translateX(-2px);clip-path:inset(10% 0 55% 0)}50%{transform:translateX(2px);clip-path:inset(55% 0 8% 0)}75%{transform:none;clip-path:none;text-shadow:-2px 0 var(--gold),2px 0 color-mix(in srgb,var(--text) 50%,transparent)}100%{text-shadow:none}}
 
 main,footer,header,.ai-note{position:relative;z-index:1}
+main{overflow-x:clip} /* el SVG del inicio sobresale en móvil: evita el desplazamiento lateral */
 
 a{color:inherit;text-decoration:none}
 img{max-width:100%;display:block}
@@ -132,6 +133,7 @@ p.lead{font-size:1.15rem;color:var(--muted);max-width:640px;margin-top:20px}
 a.tag:hover,.tag.a{color:var(--gold);border-color:color-mix(in srgb,var(--gold) 45%,transparent)}
 .card .tag,.chips .tag{text-transform:uppercase;letter-spacing:.1em}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
+.grid2{grid-template-columns:repeat(2,1fr);max-width:var(--narrow);margin-inline:auto}
 .empty{padding:28px 0;border-top:1px solid var(--line);color:var(--dim);text-align:center}
 
 /* --- Inicio --- */
@@ -266,7 +268,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 /* --- Móvil --- */
 @media (max-width:860px){
   .hero{padding:72px 0 56px}
-  .grid3,.pipe{grid-template-columns:1fr}
+  .grid3,.grid2,.pipe{grid-template-columns:1fr}
   .pipe div,.facts div{border-right:0;border-bottom:1px solid var(--line)}
   .post{grid-template-columns:96px 1fr;gap:16px}
   .thumb{--c:10px;width:96px;grid-row:1/3}

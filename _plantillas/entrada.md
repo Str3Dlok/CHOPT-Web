@@ -18,6 +18,7 @@ tags: [diario, metodologia]               # hashtags cortos, minúsculas, sin ti
 
 ## A tener en cuenta
 
-<!-- Tono: cercano y con toques de humor (es un diario, no un paper).
+<!-- Enlace a otra entrada: [texto]({{ site.baseurl }}{% post_url AAAA-MM-DD-titulo %})
+     Tono: cercano y con toques de humor (es un diario, no un paper).
      Confidencialidad: sin resultados concretos, tablas, parámetros, herramientas propias,
      ni nombres de personas, entidades, obras o colaboradores. -->

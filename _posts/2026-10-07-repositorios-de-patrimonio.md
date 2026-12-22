@@ -42,7 +42,7 @@ A partir de ahí, cada herramienta tiene su especialidad:
 
 ## Más allá de la forma
 
-Como ya comenté al hablar del [HBIM]({% post_url 2026-08-18-hbim %}), el patrimonio cultural no es solo físico. Algunas plataformas permiten añadir sobre los modelos 3D información sobre **qué sociedad vivía allí**, **sonidos de la época** o incluso descripciones de los **olores de los materiales**. Así, la digitalización no se queda en la pieza: incluye todo el patrimonio que la rodea, la sociedad y la cultura que hicieron posible esa obra.
+Como ya comenté al hablar del [HBIM]({{ site.baseurl }}{% post_url 2026-08-18-hbim %}), el patrimonio cultural no es solo físico. Algunas plataformas permiten añadir sobre los modelos 3D información sobre **qué sociedad vivía allí**, **sonidos de la época** o incluso descripciones de los **olores de los materiales**. Así, la digitalización no se queda en la pieza: incluye todo el patrimonio que la rodea, la sociedad y la cultura que hicieron posible esa obra.
 
 ## A tener en cuenta
 

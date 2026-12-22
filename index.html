@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Tesis doctoral: experiencias virtuales de patrimonio"
-description: "Tesis doctoral de Alejandro Baeza (Str3Dlok): digitalización 3D de patrimonio cultural con técnicas de videojuegos, procesos replicables y experiencias virtuales."
+title: "Tesis doctoral y herramienta para patrimonio 3D"
+description: "CHOPT: tesis doctoral de Alejandro Baeza (Str3Dlok) y aplicación en desarrollo para digitalizar, optimizar y visualizar patrimonio cultural en 3D."
 nav: inicio
 ---
 <div class="wrap">
@@ -15,7 +15,7 @@ nav: inicio
     </svg>
     <div class="label mono">Tesis doctoral · 2026 — 2030</div>
     <h1>Experiencias virtuales<br>de patrimonio <span class="gold">cultural</span></h1>
-    <p class="lead">Un flujo de trabajo validable y replicable, pensado para cualquier persona: digitalizar patrimonio con la fiabilidad que exigen restauradores y especialistas, sin necesidad de ser experto.</p>
+    <p class="lead">Un flujo de trabajo validable y replicable, pensado para cualquier persona: digitalizar patrimonio con la fiabilidad que exigen restauradores y especialistas, sin necesidad de ser experto. Todo ese conocimiento se reunirá en una aplicación: <a class="inline" href="#chopt">CHOPT</a>.</p>
     <div class="actions">
       <a class="btn cut" href="{{ '/bitacora/' | relative_url }}">Ver avances →</a>
       <a class="btn ghost cut" href="#lineas">Explorar ↓</a>
@@ -55,6 +55,21 @@ nav: inicio
       <div><span class="mono gold">04</span><h3>Validación</h3><p>Métricas objetivas y revisión experta.</p></div>
       <div><span class="mono gold">05</span><h3>Experiencia</h3><p>Tiempo real, web y realidad virtual.</p></div>
     </div>
+  </div>
+</section>
+
+<section class="tight" id="chopt">
+  <div class="wrap">
+    <div class="head center">
+      <div class="label mono">La aplicación · En desarrollo</div>
+      <h2>CH<span class="gold">OPT</span>: la tesis convertida en herramienta</h2>
+      <p class="lead"><b class="gold">C</b>ultural <b class="gold">H</b>eritage <b class="gold">Opt</b>imization. La investigación no se queda en el papel: lo aprendido durante la tesis se va reuniendo en una aplicación que se ofrecerá al público cuando termine.</p>
+    </div>
+    <div class="grid3 grid2 lines">
+      <div class="card cut gc"><span class="tag a">Add-on de Blender</span><h3>CHOPT para Blender</h3><p>El flujo de trabajo de la tesis dentro de Blender, para recorrerlo completo desde una sola herramienta.</p></div>
+      <div class="card cut gc"><span class="tag a">Visor web</span><h3>CHOPT en el navegador</h3><p>El lugar donde ver los modelos 3D desde la web, sin instalar ningún programa.</p></div>
+    </div>
+    <div class="center" style="margin-top:32px">{% if site.visor_url and site.visor_url != '' %}<a class="btn cut" href="{{ site.visor_url }}" target="_blank" rel="noopener">Abrir el visor ↗</a>{% else %}<a class="btn ghost cut" href="{{ '/visor/' | relative_url }}">Sobre el visor →</a>{% endif %}</div>
   </div>
 </section>
 

@@ -19,7 +19,7 @@ Cuando lo visité, esas experiencias todavía no estaban abiertas al público y 
 
 Son herramientas diseñadas para un **público general**, y a nivel visual son muy atractivas. Por lo que se ha ido mostrando del proceso, detrás hay fotogrametría y escaneado láser como los que ya conocemos, pero el foco está en **diseñar una gran experiencia** y no tanto en la **fidelidad arqueológica** para especialistas, al menos en lo que se muestra al visitante.
 
-No es una crítica: cada experiencia tiene su público. Pero conecta con algo que ya comenté sobre la [IA generativa]({% post_url 2026-05-25-ia-generativa-y-fidelidad %}): para divulgar se puede priorizar el impacto visual, mientras que para conservar y restaurar el dato tiene que ser fiel. Las revisiones recientes sobre exposiciones virtuales apuntan en esa línea, con la experiencia de usuario y la narrativa inmersiva como una de las grandes tendencias (Cui y Wu, 2025).
+No es una crítica: cada experiencia tiene su público. Pero conecta con algo que ya comenté sobre la [IA generativa]({{ site.baseurl }}{% post_url 2026-05-25-ia-generativa-y-fidelidad %}): para divulgar se puede priorizar el impacto visual, mientras que para conservar y restaurar el dato tiene que ser fiel. Las revisiones recientes sobre exposiciones virtuales apuntan en esa línea, con la experiencia de usuario y la narrativa inmersiva como una de las grandes tendencias (Cui y Wu, 2025).
 
 ## Lo que deja ver el turismo
 

@@ -11,7 +11,7 @@ tags: [ia, herramientas, investigacion, automatizacion, balance]
 
 ## Un balance a mitad de camino
 
-En una [entrada anterior]({% post_url 2026-05-15-ia-y-agentes %}) conté qué inteligencias artificiales estaba probando. Ahora, con la primera fase de la tesis bastante avanzada, toca hacer balance: qué me ha servido de verdad, qué se ha quedado por el camino y qué ha cambiado.
+En una [entrada anterior]({{ site.baseurl }}{% post_url 2026-05-15-ia-y-agentes %}) conté qué inteligencias artificiales estaba probando. Ahora, con la primera fase de la tesis bastante avanzada, toca hacer balance: qué me ha servido de verdad, qué se ha quedado por el camino y qué ha cambiado.
 
 ## NotebookLM: la gran aliada de esta fase
 

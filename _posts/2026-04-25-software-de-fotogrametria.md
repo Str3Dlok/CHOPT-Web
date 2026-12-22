@@ -11,7 +11,7 @@ tags: [software, fotogrametria, open-source, replicabilidad, flujo-de-trabajo]
 
 ## De dónde parto
 
-En la [entrada anterior]({% post_url 2026-04-15-primer-flujo-de-trabajo %}) conté mi primer flujo completo. Funcionó, pero tenía un problema de fondo: depende de programas con licencia de pago. Si el objetivo es que **cualquiera pueda repetir el proceso en su casa**, no puede empezar por "primero compra esto". Así que me puse a probar y comparar el software que hay ahora mismo.
+En la [entrada anterior]({{ site.baseurl }}{% post_url 2026-04-15-primer-flujo-de-trabajo %}) conté mi primer flujo completo. Funcionó, pero tenía un problema de fondo: depende de programas con licencia de pago. Si el objetivo es que **cualquiera pueda repetir el proceso en su casa**, no puede empezar por "primero compra esto". Así que me puse a probar y comparar el software que hay ahora mismo.
 
 ## El panorama
 

@@ -1,4 +1,4 @@
-// Str3Dlok · interacción común (sin dependencias)
+// CHOPT · interacción común (sin dependencias)
 (function () {
   var root = document.documentElement;
   var fino = matchMedia('(any-pointer:fine)').matches;

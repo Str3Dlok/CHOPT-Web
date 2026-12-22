@@ -11,7 +11,7 @@ tags: [metodologia, hoja-de-ruta, marco, usuarios, evaluacion]
 
 ## Por qué una hoja de ruta
 
-Después de meses de investigación previa tocaba ordenar el rumbo. El resultado es el marco que resume la [página de inicio](/): un **marco metodológico integrado** para equilibrar la alta complejidad técnica de los modelos 3D con su **utilidad práctica en conservación y museografía**, con dos ideas siempre presentes: **fidelidad** y **rendimiento**.
+Después de meses de investigación previa tocaba ordenar el rumbo. El resultado es el marco que resume la [página de inicio]({{ '/' | relative_url }}): un **marco metodológico integrado** para equilibrar la alta complejidad técnica de los modelos 3D con su **utilidad práctica en conservación y museografía**, con dos ideas siempre presentes: **fidelidad** y **rendimiento**.
 
 Tener esta hoja de ruta funciona como una brújula: le da a la investigación un foco mucho más concreto.
 

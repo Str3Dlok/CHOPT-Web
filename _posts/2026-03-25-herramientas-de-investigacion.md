@@ -11,7 +11,7 @@ tags: [herramientas, bibliografia, zotero, obsidian, investigacion, metodologia]
 
 ## Todo empieza por la frase de búsqueda
 
-En la [entrada sobre PRISMA]({% post_url 2026-03-15-prisma %}) conté cómo ordenar la revisión bibliográfica. Pero antes de ordenar hay que encontrar, y para eso hace falta la **frase clave**: la cadena de búsqueda que reúne todos los conceptos de la investigación.
+En la [entrada sobre PRISMA]({{ site.baseurl }}{% post_url 2026-03-15-prisma %}) conté cómo ordenar la revisión bibliográfica. Pero antes de ordenar hay que encontrar, y para eso hace falta la **frase clave**: la cadena de búsqueda que reúne todos los conceptos de la investigación.
 
 No es una frase cualquiera. Se construye juntando los conceptos principales con sus sinónimos (casi siempre en inglés), unidos con operadores como `AND`, `OR` y `NOT`. Un ejemplo genérico sería algo así:
 

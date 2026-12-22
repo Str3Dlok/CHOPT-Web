@@ -8,6 +8,9 @@ sitemap: false
 
 Autor: Alejandro Baeza (Str3Dlok), artista técnico 3D, desarrollador de videojuegos, docente e investigador predoctoral. Idioma del sitio: español.
 
+## Qué es CHOPT
+CHOPT (Cultural Heritage Optimization) es la aplicación que reúne la investigación de la tesis. Está en desarrollo y se ofrecerá al público cuando termine la tesis. Tiene dos partes: un add-on de Blender para recorrer el flujo de trabajo y un visor web para ver los modelos 3D desde el navegador.
+
 ## Objetivo de la tesis
 Definir un flujo de trabajo validable y replicable para digitalizar patrimonio cultural en 3D, pensado para cualquier persona y con validez para restauradores y especialistas, con la aspiración de servir como estándar técnico a nivel europeo.
 
@@ -19,6 +22,7 @@ Definir un flujo de trabajo validable y replicable para digitalizar patrimonio c
 ## Páginas
 - [Inicio]({{ '/' | absolute_url }}): objetivo, líneas de investigación y flujo de trabajo.
 - [Bitácora]({{ '/bitacora/' | absolute_url }}): diario de avances de la investigación.
+- [Visor]({% if site.visor_url and site.visor_url != '' %}{{ site.visor_url }}{% else %}{{ '/visor/' | absolute_url }}{% endif %}): visor web de CHOPT (en desarrollo).
 - [Contacto]({{ '/contacto/' | absolute_url }}): perfil y redes del autor.
 
 ## Entradas de la bitácora

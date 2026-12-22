@@ -3,8 +3,8 @@ layout: null
 sitemap: false
 ---
 {
-  "name": "Str3Dlok · Tesis doctoral",
-  "short_name": "Str3Dlok",
+  "name": "CHOPT · Tesis doctoral",
+  "short_name": "CHOPT",
   "description": "{{ site.description }}",
   "lang": "es",
   "start_url": "{{ '/' | relative_url }}",

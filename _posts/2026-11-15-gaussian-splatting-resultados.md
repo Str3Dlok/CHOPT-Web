@@ -9,7 +9,7 @@ resumen: "Probé si un Gaussian Splatting hecho con un móvil sirve para tomar m
 tags: [gaussian-splatting, 3dgs, fotogrametria, patronaje, medidas, malla]
 ---
 
-En la [primera parte]({% post_url 2026-11-01-gaussian-splatting-concepto %}) expliqué qué es el Gaussian Splatting y por qué es una tecnología tan llamativa. Ahora toca lo importante: **¿sirve para algo más que para ver?**
+En la [primera parte]({{ site.baseurl }}{% post_url 2026-11-01-gaussian-splatting-concepto %}) expliqué qué es el Gaussian Splatting y por qué es una tecnología tan llamativa. Ahora toca lo importante: **¿sirve para algo más que para ver?**
 
 ## Puesta en contexto: el caso de uso
 
@@ -63,7 +63,7 @@ La distancia entre las nubes de puntos y la geometría es tan grande que ya hay 
 Que existan empresas centradas solo en esa tarea dice mucho: **no es un paso sencillo que se pueda automatizar rápido ni resolver con un algoritmo de IA cualquiera**. Hay que distinguir dos casos:
 
 - Las herramientas que **reconstruyen a partir de la captura real** parten de datos del objeto, pero la superficie sigue siendo una interpretación.
-- Las que **generan con IA** lo que no se capturó se inventan la forma. Y volvemos a lo que comenté en [IA generativa y fidelidad]({% post_url 2026-05-25-ia-generativa-y-fidelidad %}): **IA generativa implica datos que no son reales**.
+- Las que **generan con IA** lo que no se capturó se inventan la forma. Y volvemos a lo que comenté en [IA generativa y fidelidad]({{ site.baseurl }}{% post_url 2026-05-25-ia-generativa-y-fidelidad %}): **IA generativa implica datos que no son reales**.
 
 ## Conclusiones
 

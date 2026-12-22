@@ -20,12 +20,13 @@
   <div class="wrap">
     <a class="logo" href="{{ '/' | relative_url }}">
       <img src="{{ '/assets/img/logo-header.webp' | relative_url }}" alt="" width="34" height="34">
-      <span>STR<b>3</b>DLOK</span>
+      <span>CH<b>OPT</b></span>
     </a>
     <div class="head-right">
       <nav>
         <a href="{{ '/' | relative_url }}" data-nav="inicio" {% if page.nav == 'inicio' %}class="active"{% endif %}>Inicio</a>
         <a href="{{ '/bitacora/' | relative_url }}" data-nav="bitacora" {% if page.nav == 'bitacora' or page.layout == 'post' %}class="active"{% endif %}>Bitácora</a>
+        {% if site.visor_url and site.visor_url != '' %}<a href="{{ site.visor_url }}" data-nav="visor" target="_blank" rel="noopener">Visor ↗</a>{% else %}<a href="{{ '/visor/' | relative_url }}" data-nav="visor" {% if page.nav == 'visor' %}class="active"{% endif %}>Visor</a>{% endif %}
         <a href="{{ '/contacto/' | relative_url }}" data-nav="contacto" {% if page.nav == 'contacto' %}class="active"{% endif %}>Contacto</a>
       </nav>
       <button class="theme-btn cut" id="theme-btn" type="button" aria-label="Cambiar tema" title="Cambiar tema">
@@ -43,7 +44,7 @@
 
 <footer id="bottom">
   <div class="wrap">
-    <span class="mono">© {{ 'now' | date: '%Y' }} Alejandro Baeza · Str3Dlok</span>
+    <span class="mono">© {{ 'now' | date: '%Y' }} CHOPT · Alejandro Baeza (Str3Dlok)</span>
     <span class="mono">Investigación doctoral · 2026 — 2030</span>
   </div>
 </footer>

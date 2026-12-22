@@ -39,7 +39,7 @@ Los diseños seguirán haciéndose en muchos casos con aplicaciones de ordenador
 
 La cámara de muchos móviles actuales rivaliza ya, en varios aspectos, con cámaras con las que hace una década se hacía fotogrametría de buen nivel. Con aplicaciones modernas de fotogrametría, usando solo la cámara o el sensor LiDAR en los dispositivos que lo incluyen, tanto en Android como en iOS, es posible capturar y procesar modelos de forma muy accesible.
 
-Eso sí, recordando lo que vimos con los [escáneres 3D]({% post_url 2026-07-04-escaneres-3d %}): para un público experto, el móvil es muy útil en documentación rápida, en piezas grandes o como primer registro, pero en piezas pequeñas su margen de error sigue siendo una limitación a tener en cuenta.
+Eso sí, recordando lo que vimos con los [escáneres 3D]({{ site.baseurl }}{% post_url 2026-07-04-escaneres-3d %}): para un público experto, el móvil es muy útil en documentación rápida, en piezas grandes o como primer registro, pero en piezas pequeñas su margen de error sigue siendo una limitación a tener en cuenta.
 
 ## A tener en cuenta
 

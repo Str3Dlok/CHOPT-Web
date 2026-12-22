@@ -47,7 +47,7 @@ Los resultados dependen mucho de la persona que esté al mando. Claude Code est�
 
 Sin ese control, la IA **no entiende de rendimiento, no entiende de diseño y no entiende de buenas prácticas de programación de videojuegos**. Y aunque existe mucho contenido público sobre todo ello, si no le indicamos que lo consulte y se prepare antes, los resultados serán pobres o sin ninguna profundidad.
 
-Es la misma idea que ya apareció en [IA y agentes]({% post_url 2026-05-15-ia-y-agentes %}) y en [IA generativa y fidelidad]({% post_url 2026-05-25-ia-generativa-y-fidelidad %}): la IA produce resultados **plausibles**, pero la fiabilidad la sigue poniendo el experto. En patrimonio se ha visto algo parecido: la IA generativa consigue visualizaciones convincentes, pero comete errores serios cuando falta el criterio y los datos de alguien que conozca el objeto (Fiz et al., 2026).
+Es la misma idea que ya apareció en [IA y agentes]({{ site.baseurl }}{% post_url 2026-05-15-ia-y-agentes %}) y en [IA generativa y fidelidad]({{ site.baseurl }}{% post_url 2026-05-25-ia-generativa-y-fidelidad %}): la IA produce resultados **plausibles**, pero la fiabilidad la sigue poniendo el experto. En patrimonio se ha visto algo parecido: la IA generativa consigue visualizaciones convincentes, pero comete errores serios cuando falta el criterio y los datos de alguien que conozca el objeto (Fiz et al., 2026).
 
 ## Conclusiones
 
