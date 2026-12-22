@@ -1,3 +1,7 @@
+> **Esta web ya no se mantiene aquí.** Desde el 22-12-2026 su contenido vive en [str3dlok.github.io](https://github.com/Str3Dlok/str3dlok.github.io), carpeta `Tesis-Web`. Este repositorio queda como copia del historial.
+
+> La aplicación CHOPT está en la carpeta `CHOPT-Web` de ese mismo repositorio.
+
 # CHOPT-Web
 
 Web y bitácora de la tesis doctoral de Alejandro Baeza (Str3Dlok), hecha con Jekyll y publicada con GitHub Pages en https://str3dlok.github.io/CHOPT-Web/
